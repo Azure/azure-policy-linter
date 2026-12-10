@@ -1,8 +1,8 @@
 <Project>
   <PropertyGroup>
     <LangVersion>9.0</LangVersion>
-    <Version>0.12.0</Version>
-    <PackageReleaseNotes>Added .NET 10 library and CLI assets while retaining .NET 8 compatibility. Builds and tests use .NET 10.</PackageReleaseNotes>
+    <Version>0.12.1</Version>
+    <PackageReleaseNotes>Updated the build SDK to .NET 10.0.405 for security fixes. Packages retain .NET 8 and .NET 10 compatibility.</PackageReleaseNotes>
     <!--
       Keep the public assemblies architecture-neutral regardless of a consuming build's Platform.
       The packages target any platform.
