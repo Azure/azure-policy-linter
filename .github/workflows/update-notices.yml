@@ -96,7 +96,7 @@ jobs:
       - name: Update notice branch
         if: steps.notice-changes.outputs.should_update == 'true'
         id: update-notice-branch
-        uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c # v7
+        uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7
         with:
           commit_message: Update local notice files
           commit_user_name: ${{ github.actor }}
