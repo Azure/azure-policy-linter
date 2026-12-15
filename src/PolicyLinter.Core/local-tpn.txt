@@ -4157,7 +4157,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ---------------------------------------------------------
 
-Microsoft.Bcl.Cryptography 10.0.13 - MIT
+Microsoft.Bcl.Cryptography 10.0.16 - MIT
 
 
 Copyright (c) 2021
