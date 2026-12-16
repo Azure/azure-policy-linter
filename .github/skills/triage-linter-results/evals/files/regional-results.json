@@ -1,0 +1,15 @@
+{
+  ".github\\skills\\triage-linter-results\\evals\\files\\regional-policy.json": [
+    {
+      "ruleIdentifier": "like-notlike-without-wildcards",
+      "title": "like/notLike Without Wildcards",
+      "category": "BestPractices",
+      "severity": "Warning",
+      "lineNumber": 11,
+      "linePosition": 25,
+      "description": "The condition uses the 'like' operator with value 'eastus2' which contains no wildcard (*). Without a wildcard it behaves identically to 'equals'; use 'equals' to express exact-match intent.",
+      "path": "properties.policyRule.if.like",
+      "documentationUrl": "https://github.com/Azure/azure-policy-linter/blob/main/docs/Rules/like-notlike-without-wildcards.md"
+    }
+  ]
+}

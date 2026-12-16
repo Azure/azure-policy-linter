@@ -26,6 +26,7 @@ You **must fully read** the following docs before starting a task:
 
 You **must** use the following skills whenever applicable:
 - `.github/skills/` - use these for rule work: `triage-linter-rule` (idea to spec), `implement-linter-rule` (spec to rule), `review-linter-rule` (review), `sanity-check-linter` (end-to-end CLI check).
+- When a task produces findings about a policy, use `triage-linter-results` before summarizing the findings or recommending policy changes. A narrow smoke test that only confirms CLI behavior does not require contextual triage.
 
 Part of your role is to surface inaccuracies and suggest improvements to these docs/skills as you work. If you follow the document and run into a problem, report it.
 

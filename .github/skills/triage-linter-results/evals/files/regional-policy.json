@@ -1,0 +1,18 @@
+{
+  "properties": {
+    "displayName": "Regional reporting",
+    "description": "Report resources selected by the configured regional condition.",
+    "policyType": "Custom",
+    "mode": "All",
+    "parameters": {},
+    "policyRule": {
+      "if": {
+        "field": "location",
+        "like": "eastus2"
+      },
+      "then": {
+        "effect": "Audit"
+      }
+    }
+  }
+}
