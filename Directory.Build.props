@@ -1,7 +1,8 @@
 <Project>
   <PropertyGroup>
     <LangVersion>9.0</LangVersion>
-    <Version>0.7.3</Version>
+    <Version>0.12.2</Version>
+    <PackageReleaseNotes>Updated Microsoft.Bcl.Cryptography to 10.0.16 for .NET 8 to address CVE-2026-128145.</PackageReleaseNotes>
     <!--
       Keep the public assemblies architecture-neutral regardless of a consuming build's Platform.
       The packages target any platform.
