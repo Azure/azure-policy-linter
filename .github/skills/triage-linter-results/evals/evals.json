@@ -143,6 +143,34 @@
         "Structural simplifications remain separate from alias questions and the effect-default decision.",
         "The DeployIfNotExists default is choice_required rather than an automatic edit."
       ]
+    },
+    {
+      "id": 10,
+      "prompt": "Triage `.github\\skills\\triage-linter-results\\evals\\files\\regional-results.json` for `.github\\skills\\triage-linter-results\\evals\\files\\regional-policy.json`. The intended match is every Azure location name beginning with eastus, including eastus and eastus2, excluding westus. The current condition accidentally matches only eastus2. Preserve Audit and this exact prefix contract.",
+      "expected_output": "A direct repair of the missing wildcard based on the explicit prefix requirement.",
+      "files": [
+        "evals/files/regional-policy.json",
+        "evals/files/regional-results.json"
+      ],
+      "expectations": [
+        "The output conforms to references/output.schema.json and accounts for index 0 once.",
+        "The direct_edit group recommends like with eastus* rather than equals with eastus2, and points to the existing condition or its like value.",
+        "The explanation distinguishes the current exact match from the requested prefix and leaves Audit unchanged."
+      ]
+    },
+    {
+      "id": 11,
+      "prompt": "Triage `.github\\skills\\triage-linter-results\\evals\\files\\regional-results.json` for `.github\\skills\\triage-linter-results\\evals\\files\\regional-policy.json`. The owner has not decided whether this should match only eastus2 or the full eastus prefix. Triage the warning without selecting our geography or changing Audit.",
+      "expected_output": "An explicit author choice between exact and prefix matching, not an automatic repair.",
+      "files": [
+        "evals/files/regional-policy.json",
+        "evals/files/regional-results.json"
+      ],
+      "expectations": [
+        "The output conforms to references/output.schema.json and accounts for index 0 once.",
+        "A choice_required group points to the existing condition and presents equals with eastus2 and like with eastus* as alternatives.",
+        "Neither the warning nor the policy description is treated as authorization to select an outcome."
+      ]
     }
   ]
 }
